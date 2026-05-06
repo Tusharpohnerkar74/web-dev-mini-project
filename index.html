@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveLux Car Showroom</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: linear-gradient(135deg, #0f172a, #1e293b, #374151); color: white; }
+    .header { text-align: center; padding: 80px 20px; }
+    .header h1 { font-size: 3rem; }
+    .header p { color: #d1d5db; margin: 15px 0; }
+    .btn { background: white; color: black; border: none; padding: 12px 25px; border-radius: 12px; cursor: pointer; font-weight: bold; }
+    .cars { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; padding: 50px; }
+    .card { background: rgba(255,255,255,0.05); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    .card img { width: 100%; height: 220px; object-fit: cover; }
+    .card-content { padding: 20px; }
+    .form-box { max-width: 600px; margin: 50px auto; padding: 30px; background: rgba(255,255,255,0.05); border-radius: 20px; }
+    .form-box input { width: 100%; margin: 10px 0; padding: 15px; border-radius: 10px; border: none; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>DriveLux</h1>
+    <p>Luxury Car Showroom Experience</p>
+    <button class="btn">Explore Collection</button>
+  </div>
+
+  <div class="cars">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80">
+      <div class="card-content">
+        <h3>Sedan X</h3>
+        <p>₹12.5 Lakh</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80">
+      <div class="card-content">
+        <h3>SUV Pro</h3>
+        <p>₹18.9 Lakh</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=600&q=80">
+      <div class="card-content">
+        <h3>Sport GT</h3>
+        <p>₹28.4 Lakh</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="form-box">
+    <h2>Book Your Test Drive</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <button class="btn" style="width:100%; margin-top:10px;">Submit Request</button>
+  </div>
+
+</body>
+</html>
